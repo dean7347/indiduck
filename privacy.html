@@ -242,8 +242,8 @@ DiceKnight는 <strong>회원가입이 없습니다.</strong> 앱은 처음 실�
 <tr><th>구분</th><th>항목</th><th>처리 위치 · 보관</th></tr>
 <tr><td>타자 기록</td><td>친 절과 장, 날짜, 타수, 정확도, 걸린 시간</td><td>단말기에만 저장. 앱의 「기록 모두 지우기」를 누르거나 앱을 삭제하면 지워짐</td></tr>
 <tr><td>앱 설정</td><td>글자 크기, 화면 방향, 화면 언어, 고른 성경</td><td>단말기에만 저장. 앱을 삭제하면 지워짐</td></tr>
-<tr><td>광고 관련 정보</td><td>IP 주소와 IP로 어림한 대략적인 지역, 기기·앱 정보(어느 앱에서 광고를 봤는지 포함), 앱 세트 ID 같은 식별자, 앱 실행·누르기 등 상호작용 정보, 광고 모듈의 성능 정보</td><td>Google AdMob이 광고 제공·측정, 분석, 부정 사용 방지를 위해 처리 (제4조, 제10조). 광고 ID는 사용하지 않음</td></tr>
-<tr><td>지역 확인</td><td>IP 주소 등 통신 정보</td><td>Google의 동의 관리 도구가 유럽경제지역·영국·스위스인지 가려내는 데 사용. 이 지역으로 확인되면 광고를 띄우지 않음</td></tr>
+<tr><td>광고 관련 정보</td><td>IP 주소와 IP로 어림한 대략적인 지역, 기기·앱 정보(어느 앱에서 광고를 봤는지 포함), 앱 세트 ID 같은 식별자, 앱 실행·누르기 등 상호작용 정보, 앱·광고 모듈의 비정상 종료 기록과 성능 정보</td><td>Google AdMob이 광고 제공·측정, 분석, 부정 사용 방지를 위해 처리 (제4조, 제10조). 광고 ID는 사용하지 않음</td></tr>
+<tr><td>지역 확인</td><td>IP 주소 등 통신 정보, 기기·앱 정보(앱 번호, 안드로이드 버전, 언어 등)</td><td>Google의 동의 관리 도구가 유럽경제지역·영국·스위스인지 가려낼 때 처리. 이 지역으로 확인되면 광고를 띄우지 않음</td></tr>
 <tr><td>연령대와 부모 동의 상태</td><td>Google Play가 알려 주는 연령대(예: 13~15세)와 부모 동의 상태</td><td>나이 확인이 법으로 정해진 지역(미국 일부 주 등)에서만 앱을 켤 때 확인. 저장하거나 다른 곳에 보내지 않음</td></tr>
 </table>
 <p>기록과 설정은 Google 계정 자동 백업에서 제외합니다. 새 휴대폰으로 직접 옮길 때는 기기에 따라 함께 옮겨질 수 있습니다.</p>
@@ -354,7 +354,7 @@ DiceKnight는 <strong>회원가입이 없습니다.</strong> 앱은 처음 실�
 <ul>
 <li>이용자가 치던 곳부터 이어서 치고, 지난 기록을 볼 수 있게 하기</li>
 <li>광고 제공·측정, 분석, 부정 사용 방지 (Google AdMob)</li>
-<li>법이 정한 지역에서 이용자의 연령대를 확인해 광고를 띄울지 정하기</li>
+<li>법이 정한 지역에서 이용자의 연령대를 확인해, 미성년자이거나 나이가 확인되지 않은 이용자에게 광고를 띄우지 않기</li>
 </ul>
 <h2>제3조 (개인정보의 처리 및 보유 기간)</h2>
 <table>
@@ -534,8 +534,8 @@ DiceKnight는 <strong>회원가입이 없습니다.</strong> 앱은 처음 실�
 <ul>
 <li><strong>Typing records</strong>: the verses and chapters you typed, dates, speed, accuracy and time spent. Stored only on your device until you tap "Erase all progress" in the app or uninstall it.</li>
 <li><strong>App settings</strong>: text size, screen orientation, display language and the Bible you chose. Stored only on your device until you uninstall the app.</li>
-<li><strong>Ads</strong>: Google AdMob processes your IP address and the approximate region estimated from it, device and app information (including which app showed the ad), identifiers such as the app set ID, interactions such as app launches and taps, and performance data from the ads library. It does this to show and measure ads, for analytics and to prevent fraud, and keeps the information under Google's own retention policies. The app does not use the advertising ID.</li>
-<li><strong>Region check</strong>: Google's consent tool uses connection information such as your IP address to tell whether you are in the European Economic Area, the UK or Switzerland. If you are, we do not show ads.</li>
+<li><strong>Ads</strong>: Google AdMob processes your IP address and the approximate region estimated from it, device and app information (including which app showed the ad), identifiers such as the app set ID, interactions such as app launches and taps, and crash logs and performance data from the app and the ads library. It does this to show and measure ads, for analytics and to prevent fraud, and keeps the information under Google's own retention policies. The app does not use the advertising ID.</li>
+<li><strong>Region check</strong>: Google's consent tool processes connection information such as your IP address, and device and app information such as the app ID, Android version and language, when it checks whether you are in the European Economic Area, the UK or Switzerland. If you are, we do not show ads.</li>
 <li><strong>Age range and parental consent status</strong>: only where the law requires an age check (such as some US states), the app checks the age range and parental consent status provided by Google Play when it opens. This is not stored or sent anywhere.</li>
 </ul>
 <p>Records and settings are excluded from Google account backup. When you transfer data directly to a new phone, they may be copied along with it, depending on the device.</p>
